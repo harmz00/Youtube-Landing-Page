@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header > div{
+    display: flex;
+    flex-direction: row;
+}
+
+.icon-and-logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu-div > i{
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.youtube-txt-div > p{
+    display: flex;
+    align-items: center;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.youtube-txt-div > p > span{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.youtube-txt-div > p > i{
+    color: red;
+    font-size: 25px;
+}
+
+.inp-and-mic{
+    justify-self: center;
+    align-items: center;
+    gap: 10px;
+    margin-left: 150px;
+}
+
+.search-div{
+    border: 1px solid black;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    width: 600px;
+}
+
+.search-div > input{
+    border: none;
+    margin: 7px;
+    margin-left: 14px;
+    font-size: 18px;
+    width: 100%;
+}
+
+.search-div > input:focus{
+    outline: none;
+}
+
+.search-div > button{
+    justify-self: center;
+    border: none;
+    border-left: 1px solid black;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    padding: 4px;
+    font-size: 25px;
+    padding-left: 15px;
+    padding-right: 15px;
+    cursor: pointer;
+}
+
+.mic-icon-div > button{
+    border: none;
+    padding: 10px 8px;
+    cursor: pointer; 
+    border-radius: 100%;
+}
+
+.mic-icon-div > button > i{
+   font-size: 24px;
+}
+
+.create-alarm-div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.create-alarm-div button{
+    cursor: pointer;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px 7px 10px;
+}
+
+.create-alarm-div button > span{
+    font-size: 15px;
+}
+
+.create-alarm-div i{
+    font-size: 23px;
+    cursor: pointer;
+}
+
+
+.profile-photo-div > img{
+    height: 40px;
+    width: 40px;
+    border-radius: 55px;
+    cursor: pointer;
+}
+
+.home-short-div{
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px 10px 10px;
+    border-bottom: 1px solid gray;
+}
+
+.home-div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 10px 25px 10px 10px;
+}
+
+.home-div.active{
+    background-color: rgb(226, 224, 224);
+    border-radius: 12px;
+}
+
+.home-div > i{
+    font-size: 24px;
+}
+
+.short-div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 10px 25px 10px 10px;
+}
+
+.subscription-div{
+    padding: 10px 20px;
+    border-bottom: 1px solid gray;
+    align-items: center;
+}
+
+.sub-title > p{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.subscribed-div{
+    padding-top: 15px;
+}
+
+.channel-div{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 7px 25px 7px 0px;
+}
+
+.channel-div > img{
+    width: 40px;
+    height: 38px;
+    border-radius: 52px;
+}
+
+.show-more > p{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.you-collection-div{
+    padding-top: 15px;
+}
+
+.each-you-item{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 7px 25px 7px 0px;
+}
+
+.each-you-item > i{
+    font-size: 24px;
+}
+
+.explore-collection{
+    padding-top: 15px;
+}
+
+.each-explore{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 7px 25px 7px 0px;
+}
+
+.each-explore > i{
+    font-size: 24px;
+}
+
+.more-collections{
+    padding-top: 15px;
+}
+
+.each-more-item{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 7px 25px 7px 0px;
+}
+
+.each-more-item > i{
+    color: red;
+    font-size: 24px;
+}
+
+.each-other-item{   
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 7px 25px 7px 0px;
+}
+
+.each-other-item > i{
+    font-size: 24px;
+}
+
+.links-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+.links-container a{
+    text-decoration: none;
+    color: black;
+}
+
+.sidebar-div{
+    width: 240px;
+}
+
+.copyright-div{
+    color: rgb(142, 141, 141);
+}
+
+.main-div{
+    display: flex;
+    gap: 30px;
+}
+
+.top-btn-div{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 20px;
+}
+
+.each-top-btn{
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 15px;
+}
+
+.each-top-btn:focus{
+    background-color: black;
+    color: white;
+}
