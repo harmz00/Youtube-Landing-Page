@@ -305,3 +305,22 @@ header > div{
     background-color: black;
     color: white;
 }
+
+#movies-div{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+}
+
+.image-title{
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.title-info{
+    display: flex;
+    flex-direction: column;
+}
