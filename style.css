@@ -1,4 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 
 
 *{
@@ -307,6 +309,7 @@ header > div{
 }
 
 #movies-div{
+    font-family: "Montserrat", sans-serif;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     align-items: center;
@@ -316,11 +319,46 @@ header > div{
 
 .image-title{
     display: flex;
-    gap: 10px;
-    padding-top: 10px;
+    justify-content: space-between;
 }
 
 .title-info{
     display: flex;
     flex-direction: column;
+    justify-content: center;
 }
+
+.title-info > p:first-child{
+    font-weight: 800;
+}
+
+.title-info > p:nth-child(2),
+.title-info  span{
+    color: rgb(176, 176, 176);
+}
+
+.title-info  span {
+    font-size: 12px;
+}
+
+.image-tile{
+    position: relative;
+}
+
+.image-tile > span{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    color: white;
+    font-size: 13px;
+}
+
+.option-div{
+    text-align: right;
+}
+
+.avatar-title{
+    display: flex;
+    gap: 10px;
+}
+
